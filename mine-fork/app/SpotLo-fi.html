@@ -1035,6 +1035,38 @@ body.m .hm-head:has(.hm-me){flex-wrap:nowrap;align-items:flex-start}body.m .hm-h
 }
 @media (prefers-reduced-motion:reduce){#luPick,#luPick .lp-in,#luPick .lp-av{transition:none!important}#luPick .lp-card:hover .lp-av{transform:none}}
 @media (prefers-reduced-transparency:reduce){#luPick .lp-mng,#luPick .lp-x{-webkit-backdrop-filter:none;backdrop-filter:none;background:#2a2840}}
+/* Curtir / Não curti */
+.now-acts{display:flex;align-items:center;gap:8px;flex:none;align-self:center}
+.now-fb{display:flex;gap:2px;padding:2px;border-radius:999px;background:linear-gradient(180deg,rgba(255,255,255,.12),rgba(255,255,255,.04));border:1px solid rgba(255,255,255,.14);-webkit-backdrop-filter:blur(14px) saturate(150%);backdrop-filter:blur(14px) saturate(150%);box-shadow:inset 0 1px 0 rgba(255,255,255,.22)}
+.now-fb .fb-b{width:34px;height:30px;border-radius:999px;border:0;background:none;color:var(--ink,#fff);display:grid;place-items:center;cursor:pointer;opacity:.85;position:relative}
+.now-fb .fb-b::before{content:"";position:absolute;inset:-6px -2px}
+.now-fb .fb-b:hover{background:rgba(255,255,255,.12);opacity:1}
+.fb-b svg{width:17px;height:17px}
+.fb-b.on{opacity:1;color:#fff;background:#7c4dff!important;box-shadow:0 0 0 1px rgba(255,255,255,.25)}
+.fb-b.on svg{fill:currentColor}
+.fb-b.on.dn{background:#d4373f!important}
+.fb-b:focus-visible{outline:2px solid #fff;outline-offset:2px}
+@media (prefers-reduced-motion:no-preference){.fb-b.on svg{animation:fbPop .32s cubic-bezier(.2,1.6,.4,1)}}
+@keyframes fbPop{0%{transform:scale(.6)}100%{transform:scale(1)}}
+body.m .now-acts{align-self:flex-start;margin-top:4px}
+body.m .now-fb .fb-b{width:44px;height:40px}
+body.m .now-fb .fb-b svg{width:20px;height:20px}
+/* Zen */
+#zNow .zfb{display:flex;gap:4px}
+#zNow .zfb .fb-b{width:36px;height:36px;border-radius:50%;border:0;background:none;color:inherit;display:grid;place-items:center;cursor:pointer;opacity:.85}
+#zNow .zfb .fb-b:hover{background:rgba(255,255,255,.12)}
+body.m #zNow .zfb .fb-b{width:44px;height:44px}
+/* linhas */
+.row .ac .fb-b.on{color:#fff}
+.row.fb-up .mt .t::after{content:"";display:inline-block;width:12px;height:12px;margin-left:6px;vertical-align:-1px;background:rgb(var(--c1));-webkit-mask:var(--fbm) center/contain no-repeat;mask:var(--fbm) center/contain no-repeat;--fbm:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M7 10.5V20H4.5a1 1 0 0 1-1-1v-7.5a1 1 0 0 1 1-1zM7 10.5 10.6 3.6c1.4 0 2.4 1.2 2.1 2.6L12.2 9h5.6a2 2 0 0 1 2 2.4l-1.3 6.9A2 2 0 0 1 16.5 20H7z'/%3E%3C/svg%3E")}
+.row.fb-dn{opacity:.55}
+/* menu da música */
+.sh-fb{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0 0 10px}
+.sh-fb .gbtn{min-height:44px;justify-content:center;gap:8px;font-weight:600}
+.sh-fb .gbtn.on{background:rgba(var(--c1),.5);border-color:rgba(255,255,255,.3)}
+.sh-fb .gbtn.on.dn{background:rgba(229,72,77,.5)}
+.sh-fb .gbtn.on svg{fill:currentColor}
+@media (prefers-reduced-transparency:reduce){.now-fb{-webkit-backdrop-filter:none;backdrop-filter:none;background:rgba(20,20,30,.9)}}
 </style>
 <style id="mc-skin">
 /* ================= MINE FORK: pele estilo Minecraft =================
@@ -1616,7 +1648,7 @@ const DEF={mode:'seq',loop:true,volume:70,pipVideo:true,
   goal:600,focusBlock:{on:false,start:'',end:'',hide:false},
   hotkeys:{toggle:'ctrl+opt+space',next:'ctrl+opt+right',prev:'ctrl+opt+left',zen:'ctrl+opt+z',voice:'ctrl+opt+a',mini:'ctrl+opt+m',show:'ctrl+opt+s',widget:'ctrl+opt+w',pomo:'ctrl+opt+p'},
   widget:{on:false,onTop:false},ai:{wake:false,speak:true},lastScene:-1};
-const VERSION='1.3.0';
+const VERSION='1.3.1';
 function merge(base,over){for(const k in over){if(over[k]&&typeof over[k]==='object'&&!Array.isArray(over[k])&&base[k]&&typeof base[k]==='object')merge(base[k],over[k]);else base[k]=over[k]}return base}
 function seed(){
   const a={id:uid(),src:'yt',url:'https://www.youtube.com/watch?v=jfKfPfyJRdk',yt:{v:'jfKfPfyJRdk'},title:'lofi hip hop radio – beats to relax/study to',artist:'Lofi Girl',autoTitle:true,thumb:'',palette:null,tags:['estudo','chill','beats'],vibe:2,bpm:78,repeat:1,addedAt:Date.now()};
@@ -2155,6 +2187,7 @@ function sendNativeState(full){
   const t=byId(P.cur),st=P.last||{};
   const msg={title:t?t.title||'':'',artist:t?t.artist||'':'',playing:document.body.classList.contains('playing'),duration:+st.duration||0,position:+st.time||0,thumb:t?thumbOf(t):''};
   try{const rs=getComputedStyle(document.documentElement);msg.c1=rs.getPropertyValue('--c1').trim();msg.c2=rs.getPropertyValue('--c2').trim();const tk=pomoTask();msg.task=tk?tk.t:'';msg.pomo={mode:POMO.mode,left:POMO.left,run:POMO.run}}catch(e){}
+  try{const _t=byId(P.cur);msg.fb=_t&&tKey(_t)?(TASTE().fb[tKey(_t)]||0):null}catch(e){}
   if(full)msg.scenes=SCENES.map(s=>`${s.e} ${s.n}`);
   nativeCmd('state',msg);
 }
@@ -5145,6 +5178,75 @@ function renderLuMe(){
   renderLuSet();renderLuMe();
   if(LU_PROF.on&&!LU_PROF.picked)luOpen({startup:true});
 })();
+
+/* ================= Curtir / Não curti em todo lugar (1.4.1) =================
+   Um só lugar guarda o gosto (TASTE().fb, o mesmo que o "Feito para você" usa para aprender).
+   Botões: área "Tocando", menu da música (⋯), linhas de todas as listas, Zen, PiP e o widget. */
+ICONS.up='<path d="M7 10.5V20H4.5a1 1 0 0 1-1-1v-7.5a1 1 0 0 1 1-1z"/><path d="M7 10.5 10.6 3.6c1.4 0 2.4 1.2 2.1 2.6L12.2 9h5.6a2 2 0 0 1 2 2.4l-1.3 6.9A2 2 0 0 1 16.5 20H7"/>';
+ICONS.down='<g transform="rotate(180 12 12)">'+ICONS.up+'</g>';
+function fbOf(t){const v=tKey(t);return v?(TASTE().fb[v]||0):0}
+function fbSet(t,val,from){
+  const v=tKey(t);if(!v)return;const T=TASTE();
+  if(T.fb[v]===val)delete T.fb[v];else T.fb[v]=val;
+  const now=T.fb[v]||0;
+  if(now<0&&S.fpv&&S.fpv.items)S.fpv.items=S.fpv.items.filter(x=>x.v!==v);
+  save();fbPaint();
+  if(P.view==='fpv'&&now<0)renderList();
+  try{hmRender()}catch(e){}
+  const playing=t.id===P.cur;
+  if(now>0)toast('Curtida. O “Feito para você” vai trazer mais assim.',2200);
+  else if(now<0&&playing&&from!=='row'){toast('Não curti: pulando. O ListenUp aprende.',2200);setTimeout(()=>next(true),350)}
+  else if(now<0)toast('Anotado: menos músicas assim.',2000);
+  else toast(val>0?'Curtida removida.':'Tirei o “não curti”.',1600);
+}
+/* mantém o "Feito para você" usando a mesma função */
+fpvFeedback=function(v,val){const t=S.tracks.find(x=>tKey(x)===v)||(listIds('fpv').map(byId).find(x=>x&&tKey(x)===v));if(t)fbSet(t,val,'row');else{const T=TASTE();if(T.fb[v]===val)delete T.fb[v];else T.fb[v]=val;save();fbPaint()}};
+function fbBtns(cls,t){const f=fbOf(t);
+  return `<button class="${cls} fb-b${f>0?' on':''}" data-fb="1" aria-pressed="${f>0}" title="Curtir" aria-label="Curtir">${icon('up')}</button><button class="${cls} fb-b${f<0?' on dn':''}" data-fb="-1" aria-pressed="${f<0}" title="Não curti" aria-label="Não curti">${icon('down')}</button>`}
+/* atualiza todos os botões de uma vez */
+function fbPaint(){
+  const t=byId(P.cur);const f=t?fbOf(t):0;const can=!!(t&&tKey(t));
+  const set=(root,show)=>{if(!root)return;root.style.display=show?'':'none';root.querySelectorAll('[data-fb]').forEach(b=>{const on=(+b.dataset.fb)===f&&f!==0;b.classList.toggle('on',on);b.classList.toggle('dn',on&&f<0);b.setAttribute('aria-pressed',on)})};
+  set($('#nowFb'),can);set($('#zFb'),can);
+  if(PIP.win){try{set(PIP.win.document.getElementById('pFb'),can)}catch(e){}}
+  $$('#rows .row').forEach(r=>{const rt=byId(r.dataset.id);const rf=rt?fbOf(rt):0;r.classList.toggle('fb-up',rf>0);r.classList.toggle('fb-dn',rf<0);
+    r.querySelectorAll('.ac [data-fb]').forEach(b=>{const on=(+b.dataset.fb)===rf&&rf!==0;b.classList.toggle('on',on);b.setAttribute('aria-pressed',on)})});
+  sendNativeState(false);
+}
+/* 1) área "Tocando" (PC e celular) */
+(function(){const now=$('.stage .now');const pl=$('#nowPl');if(!now||!pl)return;
+  const box=document.createElement('div');box.className='now-acts';
+  const g=document.createElement('div');g.className='now-fb';g.id='nowFb';g.setAttribute('role','group');g.setAttribute('aria-label','Curtir ou não curtir a música tocando');
+  pl.replaceWith(box);box.append(g,pl);
+  g.onclick=e=>{const b=e.target.closest('[data-fb]');const t=byId(P.cur);if(b&&t)fbSet(t,+b.dataset.fb,'now')};
+  const paintNow=()=>{const t=byId(P.cur);g.innerHTML=t?fbBtns('nfb',t):'';fbPaint()};
+  const _rn=renderNow;renderNow=function(){_rn.apply(this,arguments);paintNow()};paintNow();
+})();
+/* 2) Zen */
+(function(){const c=$('#zNow .zctrl');if(!c)return;const g=document.createElement('div');g.className='zfb';g.id='zFb';c.after(g);
+  g.addEventListener('click',e=>{e.stopPropagation();const b=e.target.closest('[data-fb]');const t=byId(P.cur);if(b&&t)fbSet(t,+b.dataset.fb,'zen')});
+  const _rn=renderNow;renderNow=function(){_rn.apply(this,arguments);const t=byId(P.cur);g.innerHTML=t?fbBtns('zb',t):'';fbPaint()};
+})();
+/* 3) PiP do navegador */
+{const _b=buildPipDoc;buildPipDoc=function(w){_b(w);const d=w.document;const vid=d.getElementById('pVid');if(!vid)return;
+  const g=d.createElement('span');g.id='pFb';g.className='pfb';vid.after(g);
+  const st=d.createElement('style');st.textContent='.pfb{display:contents}.pfb .fb-b svg{width:17px;height:17px}.pfb .fb-b.on{color:#b9a3ff;opacity:1}.pfb .fb-b.dn{color:#ff8a84}.pfb .fb-b.on svg{fill:currentColor}body.mini .pfb{display:none}';d.head.appendChild(st);
+  g.addEventListener('click',e=>{const b=e.target.closest('[data-fb]');const t=byId(P.cur);if(b&&t)fbSet(t,+b.dataset.fb,'pip')});
+  const paint=()=>{const t=byId(P.cur);g.innerHTML=t?fbBtns('sm',t):'';fbPaint()};paint();
+  const _u=updatePip;updatePip=function(full){_u.apply(this,arguments);if(full&&PIP.win===w)paint()}}}
+/* 4) widget do Mac/Windows: manda o estado e recebe os toques */
+{const _ra=runAction;runAction=function(a,msg){if(a==='like'||a==='dislike'){const t=byId(P.cur);if(t)fbSet(t,a==='like'?1:-1,'widget');return}return _ra.apply(this,arguments)}}
+/* 5) linhas de todas as listas (PC: aparece ao passar o mouse) */
+{const _fill=rowAcFill;rowAcFill=function(row){_fill(row);if(!row)return;const ac=row.querySelector('.ac');if(!ac||ac.querySelector('[data-fb]'))return;
+  const t=byId(row.dataset.id);if(!t||!tKey(t))return;ac.querySelectorAll('[data-a=fup],[data-a=fdown]').forEach(b=>b.remove());ac.insertAdjacentHTML('afterbegin',fbBtns('',t))}}
+$('#rows').addEventListener('click',e=>{const b=e.target.closest('.ac [data-fb]');if(!b)return;e.stopImmediatePropagation();const t=byId(b.closest('.row').dataset.id);if(t)fbSet(t,+b.dataset.fb,'row')},true);
+{const _rl=renderList;renderList=function(){_rl.apply(this,arguments);fbPaint()}}
+/* 6) menu da música (⋯ / toque longo) */
+{const _rm=rowMenu;rowMenu=function(id){_rm(id);const t=byId(id);const sh=$('#overlay .sheet .pls');if(!t||!sh||!tKey(t))return;const f=fbOf(t);
+  const row=document.createElement('div');row.className='sh-fb';row.setAttribute('role','group');row.setAttribute('aria-label','Curtir ou não curtir');
+  row.innerHTML=`<button class="gbtn${f>0?' on':''}" data-fb="1" aria-pressed="${f>0}">${icon('up')}${f>0?'Curtida':'Curtir'}</button><button class="gbtn${f<0?' on dn':''}" data-fb="-1" aria-pressed="${f<0}">${icon('down')}Não curti</button>`;
+  sh.before(row);row.onclick=e=>{const b=e.target.closest('[data-fb]');if(!b)return;closeSheet();setTimeout(()=>fbSet(t,+b.dataset.fb,'menu'),200)}}}
+fbPaint();
 
 // restore last
 if(S.lastPlayed&&byId(S.lastPlayed.id)){

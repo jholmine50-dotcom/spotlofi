@@ -1,20 +1,20 @@
 {
-  "version": "1.4.0",
-  "zip": "ListenUp-v1.4.0.zip",
-  "notes": "Novo modo usuário: em Ajustes › Usuários, cada pessoa (ou cada estilo, tipo Jazz e Gospel) tem a sua biblioteca, playlists e histórico. Ao abrir, o app pergunta quem está ouvindo.",
+  "version": "1.4.1",
+  "zip": "ListenUp-v1.4.1.zip",
+  "notes": "Curtir e Não curti agora em todo lugar: na música tocando, no menu da música (⋯), nas listas, no Zen, no mini player e no widget. Não curtiu a que está tocando? Ela pula, e o “Feito para você” aprende.",
   "win": {
-    "version": "1.4.0",
-    "zip": "ListenUp-Windows-app-v1.4.0.zip",
-    "notes": "Novo modo usuário: em Ajustes › Usuários, cada pessoa (ou cada estilo, tipo Jazz e Gospel) tem a sua biblioteca, playlists e histórico. Ao abrir, o app pergunta quem está ouvindo.",
-    "installer": "ListenUp-Windows-v1.4.0.zip"
+    "version": "1.4.1",
+    "zip": "ListenUp-Windows-app-v1.4.1.zip",
+    "notes": "Curtir e Não curti agora em todo lugar: na música tocando, no menu da música (⋯), nas listas, no Zen, no mini player e no widget. Não curtiu a que está tocando? Ela pula, e o “Feito para você” aprende.",
+    "installer": "ListenUp-Windows-v1.4.1.zip"
   },
   "android": {
-    "version": "1.4.0",
-    "apk": "ListenUp-1.4.0.apk",
-    "notes": "Novo modo usuário: em Ajustes › Usuários, cada pessoa (ou cada estilo, tipo Jazz e Gospel) tem a sua biblioteca, playlists e histórico. Ao abrir, o app pergunta quem está ouvindo."
+    "version": "1.4.1",
+    "apk": "ListenUp-1.4.1.apk",
+    "notes": "Curtir e Não curti agora em todo lugar: na música tocando, no menu da música (⋯), nas listas, no Zen, no mini player e no widget. Não curtiu a que está tocando? Ela pula, e o “Feito para você” aprende."
   },
   "intro": {
-    "h": "https://cdn.jsdelivr.net/gh/jholmine50-dotcom/spotlofi@main/intro/1.4.0-h.mp4",
-    "v": "https://cdn.jsdelivr.net/gh/jholmine50-dotcom/spotlofi@main/intro/1.4.0-v.mp4"
+    "h": "https://cdn.jsdelivr.net/gh/jholmine50-dotcom/spotlofi@main/intro/1.4.1-h.mp4",
+    "v": "https://cdn.jsdelivr.net/gh/jholmine50-dotcom/spotlofi@main/intro/1.4.1-v.mp4"
   }
 }

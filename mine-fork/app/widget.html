@@ -34,6 +34,7 @@ svg{width:16px;height:16px;fill:currentColor}
 .pomo.run{background:rgba(var(--c1),.5)}
 .task{font-size:11.5px;opacity:.8;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:flex;gap:6px;align-items:center}
 .task b{font-weight:600}
+.fb{display:flex;gap:0;flex:none}.fb button{width:30px;height:30px;opacity:.75}.fb button svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:round}.fb button:hover{opacity:1}.fb button.on{opacity:1;background:rgba(var(--c1),.55)}.fb button.on svg{fill:currentColor}.fb button.on.dn{background:rgba(229,72,77,.6)}.fb.off{display:none}
 .task .ok{width:18px;height:18px;border-radius:50%;border:1.5px solid rgba(255,255,255,.5);flex:none;cursor:pointer}
 .task .ok:hover{background:#30d158;border-color:transparent}
 </style>
@@ -46,6 +47,7 @@ svg{width:16px;height:16px;fill:currentColor}
     <div class="top">
       <img class="art" id="art" alt="">
       <div class="tx"><div class="t" id="t">ListenUp</div><div class="a" id="a">Nada tocando</div></div>
+      <div class="fb" id="fb"><button data-a="like" id="fbUp" title="Curtir" aria-label="Curtir"><svg viewBox="0 0 24 24"><path d="M7 10.5V20H4.5a1 1 0 0 1-1-1v-7.5a1 1 0 0 1 1-1zM7 10.5 10.6 3.6c1.4 0 2.4 1.2 2.1 2.6L12.2 9h5.6a2 2 0 0 1 2 2.4l-1.3 6.9A2 2 0 0 1 16.5 20H7z"/></svg></button><button data-a="dislike" id="fbDn" title="Não curti" aria-label="Não curti"><svg viewBox="0 0 24 24" style="transform:rotate(180deg)"><path d="M7 10.5V20H4.5a1 1 0 0 1-1-1v-7.5a1 1 0 0 1 1-1zM7 10.5 10.6 3.6c1.4 0 2.4 1.2 2.1 2.6L12.2 9h5.6a2 2 0 0 1 2 2.4l-1.3 6.9A2 2 0 0 1 16.5 20H7z"/></svg></button></div>
     </div>
     <div class="prog"><i id="p"></i></div>
     <div class="row">
@@ -75,6 +77,7 @@ window.upd=st=>{
   if(S.c1)document.documentElement.style.setProperty('--c1',S.c1);
   if(S.c2)document.documentElement.style.setProperty('--c2',S.c2);
   $('pp').innerHTML=S.playing?PAUSE:PLAY;
+  $('fb').classList.toggle('off',!S.title||S.fb==null);$('fbUp').classList.toggle('on',S.fb===1);$('fbDn').classList.toggle('on',S.fb===-1);$('fbDn').classList.toggle('dn',S.fb===-1);
   $('p').style.width=(S.duration>0?Math.min(100,S.position/S.duration*100):0)+'%';
   const P=S.pomo||{};
   $('pomo').textContent=(P.mode==='brk'?'☕ ':'🍅 ')+fmt(P.left);
