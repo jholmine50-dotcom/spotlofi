@@ -1,20 +1,20 @@
 {
-  "version": "1.4.4",
-  "zip": "ListenUp-v1.4.4.zip",
-  "notes": "Curtir pelo volume agora funciona no Mac com as teclas de volume e com o fone de ouvido: 3 toques rápidos para cima curtem, 3 para baixo é “não curti”. Segurar o botão para mudar o volume não conta.",
-  "win": {
-    "version": "1.4.4",
-    "zip": "ListenUp-Windows-app-v1.4.4.zip",
-    "notes": "Curtir pelo volume agora funciona no Mac com as teclas de volume e com o fone de ouvido: 3 toques rápidos para cima curtem, 3 para baixo é “não curti”. Segurar o botão para mudar o volume não conta.",
-    "installer": "ListenUp-Windows-v1.4.4.zip"
-  },
-  "android": {
-    "version": "1.4.4",
-    "apk": "ListenUp-1.4.4.apk",
-    "notes": "Curtir pelo volume agora funciona no Mac com as teclas de volume e com o fone de ouvido: 3 toques rápidos para cima curtem, 3 para baixo é “não curti”. Segurar o botão para mudar o volume não conta."
-  },
-  "intro": {
-    "h": "https://cdn.jsdelivr.net/gh/jholmine50-dotcom/spotlofi@main/intro/1.4.4-h.mp4",
-    "v": "https://cdn.jsdelivr.net/gh/jholmine50-dotcom/spotlofi@main/intro/1.4.4-v.mp4"
-  }
+ "version": "1.5.0",
+ "zip": "ListenUp-v1.5.0.zip",
+ "notes": "Visual novo: player fixo embaixo, tela Tocando com letra sincronizada, menu Ambiente e busca única. Novidades: fila (Tocar a seguir), rádio da música, Curtidas, Seu mês em música e despertador musical.",
+ "win": {
+  "version": "1.5.0",
+  "zip": "ListenUp-Windows-app-v1.5.0.zip",
+  "notes": "Visual novo: player fixo embaixo, tela Tocando com letra sincronizada, menu Ambiente e busca única. Novidades: fila (Tocar a seguir), rádio da música, Curtidas, Seu mês em música e despertador musical.",
+  "installer": "ListenUp-Windows-v1.5.0.zip"
+ },
+ "android": {
+  "version": "1.5.0",
+  "apk": "ListenUp-1.5.0.apk",
+  "notes": "Visual novo: player fixo embaixo, tela Tocando com letra sincronizada, menu Ambiente e busca única. Novidades: fila (Tocar a seguir), rádio da música, Curtidas, Seu mês em música e despertador musical."
+ },
+ "intro": {
+  "h": "https://cdn.jsdelivr.net/gh/jholmine50-dotcom/spotlofi@main/intro/1.5.0-h.mp4",
+  "v": "https://cdn.jsdelivr.net/gh/jholmine50-dotcom/spotlofi@main/intro/1.5.0-v.mp4"
+ }
 }
