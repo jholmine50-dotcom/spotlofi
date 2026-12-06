@@ -1,20 +1,20 @@
 {
- "version": "1.5.0",
- "zip": "ListenUp-v1.5.0.zip",
- "notes": "Visual novo: player fixo embaixo, tela Tocando com letra sincronizada, menu Ambiente e busca única. Novidades: fila (Tocar a seguir), rádio da música, Curtidas, Seu mês em música e despertador musical.",
+ "version": "1.5.1",
+ "zip": "ListenUp-v1.5.1.zip",
+ "notes": "No PC o vídeo voltou a aparecer no meio, com os controles de antes. Letra sincronizada (botão Letra), fila, rádio da música, Curtidas, busca única, Seu mês e despertador (botão ☀ no topo).",
  "win": {
-  "version": "1.5.0",
-  "zip": "ListenUp-Windows-app-v1.5.0.zip",
-  "notes": "Visual novo: player fixo embaixo, tela Tocando com letra sincronizada, menu Ambiente e busca única. Novidades: fila (Tocar a seguir), rádio da música, Curtidas, Seu mês em música e despertador musical.",
-  "installer": "ListenUp-Windows-v1.5.0.zip"
+  "version": "1.5.1",
+  "zip": "ListenUp-Windows-app-v1.5.1.zip",
+  "notes": "No PC o vídeo voltou a aparecer no meio, com os controles de antes. Letra sincronizada (botão Letra), fila, rádio da música, Curtidas, busca única, Seu mês e despertador (botão ☀ no topo).",
+  "installer": "ListenUp-Windows-v1.5.1.zip"
  },
  "android": {
-  "version": "1.5.0",
-  "apk": "ListenUp-1.5.0.apk",
-  "notes": "Visual novo: player fixo embaixo, tela Tocando com letra sincronizada, menu Ambiente e busca única. Novidades: fila (Tocar a seguir), rádio da música, Curtidas, Seu mês em música e despertador musical."
+  "version": "1.5.1",
+  "apk": "ListenUp-1.5.1.apk",
+  "notes": "No PC o vídeo voltou a aparecer no meio, com os controles de antes. Letra sincronizada (botão Letra), fila, rádio da música, Curtidas, busca única, Seu mês e despertador (botão ☀ no topo)."
  },
  "intro": {
-  "h": "https://cdn.jsdelivr.net/gh/jholmine50-dotcom/spotlofi@main/intro/1.5.0-h.mp4",
-  "v": "https://cdn.jsdelivr.net/gh/jholmine50-dotcom/spotlofi@main/intro/1.5.0-v.mp4"
+  "h": "https://cdn.jsdelivr.net/gh/jholmine50-dotcom/spotlofi@main/intro/1.5.1-h.mp4",
+  "v": "https://cdn.jsdelivr.net/gh/jholmine50-dotcom/spotlofi@main/intro/1.5.1-v.mp4"
  }
 }
