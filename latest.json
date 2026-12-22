@@ -1,20 +1,20 @@
 {
- "version": "1.5.3",
- "zip": "ListenUp-v1.5.3.zip",
- "notes": "Corrigido: o menu Ambiente (☀ Mais) agora fecha pelo X, pela tecla Esc, tocando fora ou tocando de novo no botão.",
+ "version": "1.6.0",
+ "zip": "ListenUp-v1.6.0.zip",
+ "notes": "Celular: a Biblioteca virou a tela inicial, com suas playlists primeiro (grade rápida, capas e ▶ para tocar direto). Playlist abre em tela própria com capa grande. Barra de baixo com 3 abas: Biblioteca, Buscar e Luz. Corrigida a busca do YouTube.",
  "win": {
-  "version": "1.5.3",
-  "zip": "ListenUp-Windows-app-v1.5.3.zip",
-  "notes": "Corrigido: o menu Ambiente (☀ Mais) agora fecha pelo X, pela tecla Esc, tocando fora ou tocando de novo no botão.",
-  "installer": "ListenUp-Windows-v1.5.3.zip"
+  "version": "1.6.0",
+  "zip": "ListenUp-Windows-app-v1.6.0.zip",
+  "notes": "Celular: a Biblioteca virou a tela inicial, com suas playlists primeiro (grade rápida, capas e ▶ para tocar direto). Playlist abre em tela própria com capa grande. Barra de baixo com 3 abas: Biblioteca, Buscar e Luz. Corrigida a busca do YouTube.",
+  "installer": "ListenUp-Windows-v1.6.0.zip"
  },
  "android": {
-  "version": "1.5.3",
-  "apk": "ListenUp-1.5.3.apk",
-  "notes": "Corrigido: o menu Ambiente (☀ Mais) agora fecha pelo X, pela tecla Esc, tocando fora ou tocando de novo no botão."
+  "version": "1.6.0",
+  "apk": "ListenUp-1.6.0.apk",
+  "notes": "Celular: a Biblioteca virou a tela inicial, com suas playlists primeiro (grade rápida, capas e ▶ para tocar direto). Playlist abre em tela própria com capa grande. Barra de baixo com 3 abas: Biblioteca, Buscar e Luz. Corrigida a busca do YouTube."
  },
  "intro": {
-  "h": "https://cdn.jsdelivr.net/gh/jholmine50-dotcom/spotlofi@main/intro/1.5.1-h.mp4",
-  "v": "https://cdn.jsdelivr.net/gh/jholmine50-dotcom/spotlofi@main/intro/1.5.1-v.mp4"
+  "h": "https://cdn.jsdelivr.net/gh/jholmine50-dotcom/spotlofi@main/intro/1.6.0-h.mp4",
+  "v": "https://cdn.jsdelivr.net/gh/jholmine50-dotcom/spotlofi@main/intro/1.6.0-v.mp4"
  }
 }
