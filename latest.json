@@ -1,12 +1,12 @@
 {
- "version": "1.6.0",
- "zip": "ListenUp-v1.6.0.zip",
- "notes": "Celular: a Biblioteca virou a tela inicial, com suas playlists primeiro (grade rápida, capas e ▶ para tocar direto). Playlist abre em tela própria com capa grande. Barra de baixo com 3 abas: Biblioteca, Buscar e Luz. Corrigida a busca do YouTube.",
+ "version": "1.6.1",
+ "zip": "ListenUp-v1.6.1.zip",
+ "notes": "PC: o Início virou a Biblioteca nova, com suas playlists primeiro (grade rápida, capas e ▶), Tocadas recentemente e todas as músicas. A playlist abre com capa grande, ▶ Tocar, Aleatório e ⋯. Para você e Comunidade ficam em Descobrir.",
  "win": {
-  "version": "1.6.0",
-  "zip": "ListenUp-Windows-app-v1.6.0.zip",
-  "notes": "Celular: a Biblioteca virou a tela inicial, com suas playlists primeiro (grade rápida, capas e ▶ para tocar direto). Playlist abre em tela própria com capa grande. Barra de baixo com 3 abas: Biblioteca, Buscar e Luz. Corrigida a busca do YouTube.",
-  "installer": "ListenUp-Windows-v1.6.0.zip"
+  "version": "1.6.1",
+  "zip": "ListenUp-Windows-app-v1.6.1.zip",
+  "notes": "PC: o Início virou a Biblioteca nova, com suas playlists primeiro (grade rápida, capas e ▶), Tocadas recentemente e todas as músicas. A playlist abre com capa grande, ▶ Tocar, Aleatório e ⋯. Para você e Comunidade ficam em Descobrir.",
+  "installer": "ListenUp-Windows-v1.6.1.zip"
  },
  "android": {
   "version": "1.6.0",
